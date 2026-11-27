@@ -40,7 +40,7 @@
   },
   {
    "name": "doom",
-   "title": "Doom",
+   "title": "DOOM",
    "author": "id Software, wup-homebrew",
    "version": "1.0.2",
    "category": "tool",
@@ -51,7 +51,7 @@
    "url": "https://github.com/ravensclawx/wup-doom",
    "screens": 0,
    "app_dls": 0,
-   "md5": "704671573b5ddda091ce31715a75229f",
+   "md5": "6f84a468490427458e0a9d1412b8c82d",
    "filesize": 1976,
    "extracted": 4357,
    "binary": "apps/doom/doom.wup",
