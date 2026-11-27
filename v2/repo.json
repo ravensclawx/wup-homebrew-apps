@@ -42,7 +42,7 @@
    "name": "doom",
    "title": "DOOM",
    "author": "id Software, wup-homebrew",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "category": "tool",
    "license": "GPL-3.0-or-later",
    "description": "Knee-Deep in the Dead. Rip and tear!",
@@ -51,9 +51,9 @@
    "url": "https://github.com/ravensclawx/wup-doom",
    "screens": 0,
    "app_dls": 0,
-   "md5": "a800f0e47d35b04ee8d7b631230dacb8",
-   "filesize": 1976,
-   "extracted": 4357,
+   "md5": "ac1db27cd476208628a225f0e508455e",
+   "filesize": 1975,
+   "extracted": 4356,
    "binary": "apps/doom/doom.wup",
    "updated": "26/11/2026"
   }
