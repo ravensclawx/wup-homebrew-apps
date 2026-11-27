@@ -37,6 +37,25 @@
    "extracted": 101,
    "binary": "apps/wup_stream/wup_stream.wup",
    "updated": "26/11/2026"
+  },
+  {
+   "name": "doom",
+   "title": "Doom",
+   "author": "id Software, wup-homebrew",
+   "version": "1.0.0",
+   "category": "tool",
+   "license": "GPL-3.0-or-later",
+   "description": "The shareware episode, with OPL music",
+   "details": "The shareware episode, with OPL music",
+   "changelog": "",
+   "url": "https://github.com/ravensclawx/wup-doom",
+   "screens": 0,
+   "app_dls": 0,
+   "md5": "b4201a54aefda661d78cfd93dc3668b7",
+   "filesize": 1975,
+   "extracted": 4357,
+   "binary": "apps/doom/doom.wup",
+   "updated": "26/11/2026"
   }
  ]
 }
