@@ -1,3 +1,23 @@
 {
- "packages": []
+ "packages": [
+  {
+   "name": "hello_world",
+   "title": "Hello World",
+   "author": "wup-homebrew",
+   "version": "1.0",
+   "category": "tool",
+   "license": "GPL-3.0-or-later",
+   "description": "A basic sample app written with libwup",
+   "details": "A basic sample app written with libwup",
+   "changelog": "",
+   "url": "https://github.com/ravensclawx/wup-homebrew",
+   "screens": 0,
+   "app_dls": 0,
+   "md5": "258d44e262e9e64feceb62a5eda41106",
+   "filesize": 49,
+   "extracted": 49,
+   "binary": "apps/hello_world/hello_world.wup",
+   "updated": "26/11/2026"
+  }
+ ]
 }
