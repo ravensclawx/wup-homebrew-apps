@@ -20,6 +20,25 @@
    "updated": "26/11/2026"
   },
   {
+   "name": "melonds",
+   "title": "melonDS",
+   "author": "melonDS team, ravensclawx",
+   "version": "1.1.0",
+   "category": "emu",
+   "license": "GPL-3.0-or-later",
+   "description": "Touching is good. Again.",
+   "details": "Touching is good. Again.",
+   "changelog": "",
+   "url": "https://github.com/ravensclawx/melonDS-wup",
+   "screens": 0,
+   "app_dls": 0,
+   "md5": "754daaf8831bbaada8007ca0cdff8b70",
+   "filesize": 93,
+   "extracted": 93,
+   "binary": "apps/melonds/melonds.wup",
+   "updated": "27/11/2026"
+  },
+  {
    "name": "doom",
    "title": "DOOM",
    "author": "id Software, wup-homebrew",
