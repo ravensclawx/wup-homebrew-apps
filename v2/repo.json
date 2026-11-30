@@ -61,7 +61,7 @@
    "name": "azahar",
    "title": "Azahar",
    "author": "Azahar team, ravensclawx",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "emu",
    "license": "GPL-2.0-or-later",
    "description": "A free and open-source Nintendo 3DS emulator",
@@ -70,17 +70,17 @@
    "url": "https://github.com/ravensclawx/wup-azahar",
    "screens": 0,
    "app_dls": 0,
-   "md5": "fa995b077cf6bf7fddbfa55c6a53c481",
-   "filesize": 99,
-   "extracted": 99,
+   "md5": "04c2d3c243a9f4196cc64ecb3a868929",
+   "filesize": 100,
+   "extracted": 100,
    "binary": "apps/azahar/azahar.wup",
-   "updated": "28/11/2026"
+   "updated": "29/11/2026"
   },
   {
    "name": "cemu",
    "title": "Cemu",
    "author": "Cemu team, ravensclawx",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "emu",
    "license": "MPL-2.0",
    "description": "A free and open-source Wii U emulator",
@@ -89,11 +89,30 @@
    "url": "https://github.com/ravensclawx/wup-cemu",
    "screens": 0,
    "app_dls": 0,
-   "md5": "9b83d8a9d26ef6630a08dfafedcd2cf7",
-   "filesize": 101,
-   "extracted": 101,
+   "md5": "e400680dc6a0cbe2ff09662bce1084c1",
+   "filesize": 102,
+   "extracted": 102,
    "binary": "apps/cemu/cemu.wup",
-   "updated": "28/11/2026"
+   "updated": "29/11/2026"
+  },
+  {
+   "name": "amiibo_manager",
+   "title": "Amiibo Manager",
+   "author": "wup-homebrew",
+   "version": "1.0.0",
+   "category": "tool",
+   "license": "GPL-3.0-or-later",
+   "description": "Back up amiibo and write them to blank tags",
+   "details": "Back up amiibo and write them to blank tags",
+   "changelog": "",
+   "url": "https://github.com/ravensclawx/wup-amiibo-manager",
+   "screens": 0,
+   "app_dls": 0,
+   "md5": "d89b625d2ed9686a80db362f788e2318",
+   "filesize": 267,
+   "extracted": 267,
+   "binary": "apps/amiibo_manager/amiibo_manager.wup",
+   "updated": "29/11/2026"
   }
  ]
 }
