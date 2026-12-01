@@ -80,7 +80,7 @@
    "name": "homebrew_menu",
    "title": "Homebrew Menu",
    "author": "wup-homebrew",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "category": "system",
    "license": "GPL-3.0-or-later",
    "description": "The Homebrew Menu",
@@ -89,11 +89,11 @@
    "url": "https://github.com/ravensclawx/wup-homebrew",
    "screens": 0,
    "app_dls": 0,
-   "md5": "fdbd67613cbce9852335327afa1e6e13",
+   "md5": "8d6dbc79ce691dfb744b5e8318a29a82",
    "filesize": 275,
    "extracted": 275,
    "binary": "",
-   "updated": "18/11/2026"
+   "updated": "30/11/2026"
   }
  ]
 }
