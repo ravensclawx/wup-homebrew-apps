@@ -4,7 +4,7 @@
    "name": "retroarch",
    "title": "RetroArch",
    "author": "libretro, wup-homebrew",
-   "version": "1.19.1",
+   "version": "1.19.1-wup2",
    "category": "emu",
    "license": "GPL-3.0-or-later",
    "description": "Classic games, all in one place.",
@@ -13,17 +13,17 @@
    "url": "https://github.com/ravensclawx/wup-retroarch",
    "screens": 0,
    "app_dls": 0,
-   "md5": "ddae9c7b39f04a94ef8980698b517fea",
+   "md5": "6b747a4ba52c2aca3b1b661e56c1efbd",
    "filesize": 793,
-   "extracted": 1079,
+   "extracted": 1074,
    "binary": "apps/retroarch/retroarch.wup",
-   "updated": "26/11/2026"
+   "updated": "30/11/2026"
   },
   {
    "name": "melonds",
    "title": "melonDS",
    "author": "melonDS team, ravensclawx",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "category": "emu",
    "license": "GPL-3.0-or-later",
    "description": "A free and open-source Nintendo DS emulator",
@@ -32,17 +32,17 @@
    "url": "https://github.com/ravensclawx/wup-melonds",
    "screens": 0,
    "app_dls": 0,
-   "md5": "2bc0113107d835f76dd2f96ceb2e5469",
-   "filesize": 92,
-   "extracted": 92,
+   "md5": "3dc43e132a0646e9b69b0e61821f78e4",
+   "filesize": 93,
+   "extracted": 93,
    "binary": "apps/melonds/melonds.wup",
-   "updated": "28/11/2026"
+   "updated": "30/11/2026"
   },
   {
    "name": "doom",
    "title": "DOOM",
    "author": "id Software, wup-homebrew",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "category": "tool",
    "license": "GPL-3.0-or-later",
    "description": "Knee-Deep in the Dead. Rip and tear!",
@@ -51,17 +51,17 @@
    "url": "https://github.com/ravensclawx/wup-doom",
    "screens": 0,
    "app_dls": 0,
-   "md5": "ac1db27cd476208628a225f0e508455e",
-   "filesize": 1975,
+   "md5": "a3d2e329a9e7d488e19bf465894a53d1",
+   "filesize": 1974,
    "extracted": 4356,
    "binary": "apps/doom/doom.wup",
-   "updated": "26/11/2026"
+   "updated": "30/11/2026"
   },
   {
    "name": "azahar",
    "title": "Azahar",
    "author": "Azahar team, ravensclawx",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "category": "emu",
    "license": "GPL-2.0-or-later",
    "description": "A free and open-source Nintendo 3DS emulator",
@@ -70,17 +70,17 @@
    "url": "https://github.com/ravensclawx/wup-azahar",
    "screens": 0,
    "app_dls": 0,
-   "md5": "04c2d3c243a9f4196cc64ecb3a868929",
+   "md5": "4dc0043778eb6786c2daeaece4f668df",
    "filesize": 100,
    "extracted": 100,
    "binary": "apps/azahar/azahar.wup",
-   "updated": "29/11/2026"
+   "updated": "30/11/2026"
   },
   {
    "name": "cemu",
    "title": "Cemu",
    "author": "Cemu team, ravensclawx",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "category": "emu",
    "license": "MPL-2.0",
    "description": "A free and open-source Wii U emulator",
@@ -89,17 +89,17 @@
    "url": "https://github.com/ravensclawx/wup-cemu",
    "screens": 0,
    "app_dls": 0,
-   "md5": "e400680dc6a0cbe2ff09662bce1084c1",
+   "md5": "983fd2857f4b1095b90d560db3b75241",
    "filesize": 102,
    "extracted": 102,
    "binary": "apps/cemu/cemu.wup",
-   "updated": "29/11/2026"
+   "updated": "30/11/2026"
   },
   {
    "name": "amiibo_manager",
    "title": "Amiibo Manager",
    "author": "wup-homebrew",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "category": "tool",
    "license": "GPL-3.0-or-later",
    "description": "Back up amiibo and write them to blank tags",
@@ -108,11 +108,11 @@
    "url": "https://github.com/ravensclawx/wup-amiibo-manager",
    "screens": 0,
    "app_dls": 0,
-   "md5": "d89b625d2ed9686a80db362f788e2318",
+   "md5": "1cd83a5a1a6798a135a3f7ed76791d17",
    "filesize": 267,
    "extracted": 267,
    "binary": "apps/amiibo_manager/amiibo_manager.wup",
-   "updated": "29/11/2026"
+   "updated": "30/11/2026"
   }
  ]
 }
