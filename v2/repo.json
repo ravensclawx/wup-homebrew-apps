@@ -80,7 +80,7 @@
    "name": "cemu",
    "title": "Cemu",
    "author": "Cemu team, ravensclawx",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "category": "emu",
    "license": "MPL-2.0",
    "description": "A free and open-source Wii U emulator",
@@ -89,11 +89,11 @@
    "url": "https://github.com/ravensclawx/wup-cemu",
    "screens": 0,
    "app_dls": 0,
-   "md5": "983fd2857f4b1095b90d560db3b75241",
+   "md5": "eb97b40eec3b4676e1899ef14ecf13c3",
    "filesize": 102,
    "extracted": 102,
    "binary": "apps/cemu/cemu.wup",
-   "updated": "30/11/2026"
+   "updated": "01/12/2026"
   },
   {
    "name": "amiibo_manager",
