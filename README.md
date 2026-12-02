@@ -7,5 +7,5 @@ packages, `zips/<name>.zip` holds each one's files (MD5 in `repo.json`), `packag
 
 Generated, not edited: in wup-homebrew, `python3 wup-menu/tools/mkrepo.py`, then copy `wup-menu/build/repo/` here.
 
-The apps' sources:
-[RetroArch](https://github.com/ravensclawx/wup-retroarch), [melonDS](https://github.com/ravensclawx/wup-melonds), [Azahar](https://github.com/ravensclawx/wup-azahar), [Cemu](https://github.com/ravensclawx/wup-cemu), [DOOM](https://github.com/ravensclawx/wup-doom) and [Amiibo Manager](https://github.com/ravensclawx/wup-amiibo-manager) in their own repositories (each package's `url` in `repo.json`).
+The apps' sources: [RetroArch](https://github.com/ravensclawx/wup-retroarch) and [DOOM](https://github.com/ravensclawx/wup-doom), in their own
+repositories (each package's `url` in `repo.json`).
