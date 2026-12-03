@@ -7,5 +7,5 @@ packages, `zips/<name>.zip` holds each one's files (MD5 in `repo.json`), `packag
 
 Generated, not edited: in wup-homebrew, `python3 menu/tools/mkrepo.py`, then copy `menu/build/repo/` here.
 
-The apps' sources: [RetroArch](https://github.com/ravensclawx/wup-retroarch) and [DOOM](https://github.com/ravensclawx/wup-doom), in their own
+The apps' sources: [RetroArch](https://github.com/ravensclawx/wup-retroarch), [DOOM](https://github.com/ravensclawx/wup-doom) and [Moonlight](https://github.com/ravensclawx/wup-moonlight), in their own
 repositories (each package's `url` in `repo.json`).

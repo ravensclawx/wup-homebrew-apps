@@ -37,6 +37,25 @@
    "extracted": 4356,
    "binary": "apps/doom/doom.wup",
    "updated": "30/11/2026"
+  },
+  {
+   "name": "moonlight",
+   "title": "Moonlight",
+   "author": "ravensclawx",
+   "version": "1.0.0",
+   "category": "game",
+   "license": "GPL-3.0-or-later",
+   "description": "Play games from your computer with Sunshine",
+   "details": "Play games from your computer with Sunshine",
+   "changelog": "",
+   "url": "https://github.com/ravensclawx/wup-moonlight",
+   "screens": 0,
+   "app_dls": 0,
+   "md5": "62bd6cb4e144cdd7fbc1f8cfdd65e4e9",
+   "filesize": 446,
+   "extracted": 446,
+   "binary": "apps/moonlight/moonlight.wup",
+   "updated": "02/12/2026"
   }
  ]
 }
